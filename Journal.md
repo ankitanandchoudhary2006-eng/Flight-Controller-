@@ -7,3 +7,17 @@ then Comes the IMU . It is there for Intercial meserment unit . It measures line
 
  then for the Barometer that calculated the altitute I considered BMP280 as it is the DIY drone standard and then at the END I added a magnometer (which helps in finding/determining the direction ) . I considered LIS3MDL for it <br> <img width="600" height="320" alt="images" src="https://github.com/user-attachments/assets/f35e6981-5874-41c3-9161-52852328c492" />
 <br>
+
+## 20th December :- 3.75 hours 
+### Making the schematics - 1 (Adding USB-C / Power circuit / EEPROM / SD Card and all the sensores Circuit )
+SO First I added the USB-C symbol and made it's circuit then for the 3.3V Voltage regulator I choosed AMS1117-3.3 and made it's required circuit as well . <br> <img width="991" height="557" alt="image" src="https://github.com/user-attachments/assets/1fc5b8b0-2753-4064-9229-ad94c93e55ea" />
+<br>
+then I moved and started making the circuit for the EEPROM . It is a chip that stores some meory when the flight controller is off . Like the calaberations , settings . So that we don't need to set them evertime we switch on the flight controller . So for it I am using AT24CS64-SSHM . and made it's required circuit as per the data-sheet and added proper labels onto it and then after that I added a MicroSD Card so that we can store any flight Data . <br> <img width="1112" height="511" alt="image" src="https://github.com/user-attachments/assets/8bc057d4-cdab-434b-8e40-8f5d1d80df79" />
+<br>
+
+then It was time for the Sensore . Starting with the IMU , First I added LSM6DS3 Symbol then I made the respective circuit with all the caps and connection .It will communicated to the MCU via I2C  <br><img width="551" height="612" alt="image" src="https://github.com/user-attachments/assets/2fa0c0f9-795f-4815-8ad8-835f782a4a09" />
+<br>then I made the barometer ciruit and labeled everthing well <br><img width="403" height="577" alt="Screenshot 2026-12-26 235226" src="https://github.com/user-attachments/assets/cf132725-bb2e-4314-a4e9-260de4beb481" />
+ <br> and at the END I made the magnetometer circuit <br><img width="621" height="555" alt="image" src="https://github.com/user-attachments/assets/5a464ab3-6f5e-49ab-bbf1-f21ca9181f05" />
+<br>
+
+I rechecked everything and things were good to GO . Now I will make the STM32 circuit and the pin connector circuit.
