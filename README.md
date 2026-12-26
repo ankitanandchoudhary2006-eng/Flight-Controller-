@@ -26,4 +26,16 @@ So I made a custom flight controller based on STM32F411RETx . It has 4 outputs f
  ## NOTE 
  **Proper BOM for PCBA is in the BOM.csv**
 
+ ## Schematics
  
+ <img width="901" height="723" alt="Screenshot 2026-12-27 032018" src="https://github.com/user-attachments/assets/a2f8d9ff-200b-431f-9b71-e04629edabce" />
+
+ ## PCB
+ 
+ <img width="912" height="668" alt="Screenshot 2026-12-27 025413" src="https://github.com/user-attachments/assets/3038e5e1-1a73-4925-9811-de1fd3f59e14" />
+
+
+ ## 3D LOOK
+ <img width="711" height="602" alt="Screenshot 2026-12-27 030259" src="https://github.com/user-attachments/assets/5f69d7bf-650b-432b-81e4-b3407d466be6" />
+<img width="742" height="506" alt="Screenshot 2026-12-27 025425" src="https://github.com/user-attachments/assets/cfdf8e5c-0e32-4bb4-801c-62647d57aac9" />
+<img width="692" height="602" alt="Screenshot 2026-12-27 030329" src="https://github.com/user-attachments/assets/5a0645e7-c97a-4dbd-bb27-a6055ee4aa8b" />
