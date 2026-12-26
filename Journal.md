@@ -29,7 +29,7 @@ So First I added the connnectors for the 4 Motors that could be connected to the
 <br>  then it was time for the main thing . First I added the decouping caps for it then I added the ossilator circuit for the STM32 then one by one I layed out all the labels and the rest of the connections onto the STM32 and rechecked evething and at the end this is how it looks <br> <img width="682" height="557" alt="Screenshot 2026-12-27 001356" src="https://github.com/user-attachments/assets/32529fdd-09db-453e-a372-f05d805941c5" />
 <br>
 
-## 21 December :- 2.1 hour
+## 21 December :- 2.75 hour
 ### making the PCB Layout 1 ( Organizing all the components into circuits)
 
 So this is how the PCB layout looked when we started <br> <img width="571" height="586" alt="Screenshot 2026-12-27 003808" src="https://github.com/user-attachments/assets/e87ef092-369a-45f8-88af-c6fc05273c1c" />
@@ -39,4 +39,10 @@ So this is how the PCB layout looked when we started <br> <img width="571" heigh
 <br>
 then prior to that and the longest . It took me to make the layout for all the compoentns connected to the STM32 First I placed it's Ossilator circuit , boot and reset button . I made sure that there was enough space for routing later on <br><img width="757" height="522" alt="Screenshot 2026-12-27 010410" src="https://github.com/user-attachments/assets/7afd44dc-7eb0-4995-80d1-c1c5145119fd" />
 <br> then came the hardest part placing all the other capsacitors and resistors near each of the repective connections of the STM32 . STM32 itself has a very small footprint and placing all the caps and resisitor for different connection turned out to be even more difficult because there isn't much of space that I had over to that I should place all of them in such a way that routing aroung them could be possible . Ya after multiple changes . I came up with this <br> <img width="787" height="667" alt="Screenshot 2026-12-27 012141" src="https://github.com/user-attachments/assets/608777e8-2fc3-4e89-9cda-c18b2e2bbeb4" />
+<br>
+
+## 21 December :- 2.25 hours 
+### making the PCB Layout 2 (Placing all the components and finilizing the layout)
+NOW I started placing all the components as a set for the PCB first I routed the direecial pair beacuse it is the hardest part that goes in while routing then I placed all the components as close to there connections and I added the connectors at the side of the PCB as well after that I added screw holes onto the sides of the PCB <br><img width="703" height="591" alt="Screenshot 2026-12-27 013755" src="https://github.com/user-attachments/assets/d561dfab-176e-4d43-b28a-d8383deec9f5" /> <br> then I labeled each of the connectors as well <br><img width="707" height="577" alt="Screenshot 2026-12-27 014526" src="https://github.com/user-attachments/assets/06e78b4f-6d21-4330-9aba-a8d6971f8119" /> <br>It was looking a bit too messy So I removed all the unnessry silkscreen and added a simple text logo and this is how the final PCB layout  looks <br><img width="622" height="567" alt="Screenshot 2026-12-27 014737" src="https://github.com/user-attachments/assets/505b6159-0232-4e91-835b-12fb4225a88b" />
+<br>  <img width="683" height="652" alt="Screenshot 2026-12-27 014747" src="https://github.com/user-attachments/assets/d4edc66b-7543-4c42-adef-f7aa884ed718" />
 <br>
