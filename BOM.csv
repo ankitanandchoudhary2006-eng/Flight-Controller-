@@ -1,0 +1,40 @@
+Comment,Quantity,Total USD($),Link
+PCB, 1 set(5 pieces) ,4, jlcpcb.com
+PCBA, for 2 PCB , 136.64 , jlcpcb.com
+JLC Shipping , , 9.5  , jlcpcb.com
+Total  ,  , 150.14 ,  jlcpcb.com
+PCBA BreakDown,PCBA BreakDown,PCBA BreakDown,PCBA BreakDown
+22u,10,0.4560,https://jlcpcb.com/partdetail/HRE-CGA0402X5R226M6R3GT/C6119784
+2.2u,24,0.1056,https://jlcpcb.com/partdetail/13164-CL05A225MQ5NSNC/C12530
+1u,20,0.0800,https://jlcpcb.com/partdetail/53938-CL05A105KA5NQNC/C52923
+20p,20,0.0340,https://jlcpcb.com/partdetail/1906-0402CG200J500NT/C1554
+0.1u,33,0.0792,https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525
+100n,33,0.0792,https://jlcpcb.com/partdetail/1877-CL05B104KO5NNNC/C1525
+LED,20,0.2460,https://jlcpcb.com/partdetail/Hubei_KENTOElec-KT0603W/C2290
+USB_C_Receptacle_USB2.0_14P,2,0.8006,https://jlcpcb.com/partdetail/CHINBAN-USBC1_AF050/C50285714
+Micro_SD_Card_Det1,2,0.1642,https://jlcpcb.com/partdetail/JXTCONN-TF_PUSHP9/C53207815
+1.5k,20,0.0360,https://jlcpcb.com/partdetail/26610-0402WGF1501TCE/C25867
+10k,20,0.0180,https://jlcpcb.com/partdetail/26487-0402WGF1002TCE/C25744
+22,33,0.0330,https://jlcpcb.com/partdetail/25835-0402WGF220JTCE/C25092
+5.1k,31,0.0248,https://jlcpcb.com/partdetail/26648-0402WGF5101TCE/C25905
+SW_Push,4,2.3204,https://jlcpcb.com/partdetail/138145-DSIC08THGET/C126865
+AMS1117-3.3,2,0.4020,https://jlcpcb.com/partdetail/Advanced_MonolithicSystems-AMS1117_33/C6186
+LSM6DS3,2,2.6338,https://jlcpcb.com/partdetail/STMicroelectronics-LSM6DS3TRC/C967633
+STM32F411RETx,2,21.4004,https://jlcpcb.com/partdetail/STMicroelectronics-STM32F411RET6/C94355
+AT24CS64-SSHM,2,2.2614,https://jlcpcb.com/partdetail/MicrochipTech-AT24CS64_SSHMB/C615478
+25MHz,5,0.7435,https://jlcpcb.com/partdetail/TAITIENElec-XXCEELNANF25MHZ/C117869
+BMP280,2,26.0734,https://jlcpcb.com/partdetail/BoschSensortec-BMP280/C83291
+LIS3MDL,2,11.7116,https://jlcpcb.com/partdetail/STMicroelectronics-LIS3MDLTR/C478483
+Total BreakDown,Total BreakDown,Total BreakDown,Total BreakDown
+Components,1,69.7031,
+Setup Fee,1,25.75,
+Stencil,1,8.27,
+Feeders Loading,1,23.25,
+SMT Assembly,1,1.20,
+Hand-soldering,1,3.61,
+Manual Assembly,1,1.06,
+X-Ray Inspection,1,3.30,
+Packaging,1,0.50,
+Shipping,1,9.50,
+PCB,1,4.00,
+GRAND TOTAL,,150.1431,
