@@ -41,8 +41,23 @@ then prior to that and the longest . It took me to make the layout for all the c
 <br> then came the hardest part placing all the other capsacitors and resistors near each of the repective connections of the STM32 . STM32 itself has a very small footprint and placing all the caps and resisitor for different connection turned out to be even more difficult because there isn't much of space that I had over to that I should place all of them in such a way that routing aroung them could be possible . Ya after multiple changes . I came up with this <br> <img width="787" height="667" alt="Screenshot 2026-12-27 012141" src="https://github.com/user-attachments/assets/608777e8-2fc3-4e89-9cda-c18b2e2bbeb4" />
 <br>
 
-## 21 December :- 2.25 hours 
+## 22 December :- 2.25 hours 
 ### making the PCB Layout 2 (Placing all the components and finilizing the layout)
 NOW I started placing all the components as a set for the PCB first I routed the direecial pair beacuse it is the hardest part that goes in while routing then I placed all the components as close to there connections and I added the connectors at the side of the PCB as well after that I added screw holes onto the sides of the PCB <br><img width="703" height="591" alt="Screenshot 2026-12-27 013755" src="https://github.com/user-attachments/assets/d561dfab-176e-4d43-b28a-d8383deec9f5" /> <br> then I labeled each of the connectors as well <br><img width="707" height="577" alt="Screenshot 2026-12-27 014526" src="https://github.com/user-attachments/assets/06e78b4f-6d21-4330-9aba-a8d6971f8119" /> <br>It was looking a bit too messy So I removed all the unnessry silkscreen and added a simple text logo and this is how the final PCB layout  looks <br><img width="622" height="567" alt="Screenshot 2026-12-27 014737" src="https://github.com/user-attachments/assets/505b6159-0232-4e91-835b-12fb4225a88b" />
 <br>  <img width="683" height="652" alt="Screenshot 2026-12-27 014747" src="https://github.com/user-attachments/assets/d4edc66b-7543-4c42-adef-f7aa884ed718" />
+<br>
+
+## 23 December :- 3.8 hours 
+### Routing the PCB 
+So I started with routing the PCB . First I routed the Voltage regulator and the USB-C <br><img width="808" height="677" alt="Screenshot 2026-12-27 015709" src="https://github.com/user-attachments/assets/6d3abd1b-898d-40b2-af98-95d485dda7ed" />
+<br> after that I routed the Ossilator <br><img width="798" height="652" alt="Screenshot 2026-12-27 020223" src="https://github.com/user-attachments/assets/1b70099a-7699-4ad1-ad59-53bf5200255a" /> <br> then there were too many routs to start with , SO I did a simple job . I started routin gall the simple routs that I could see on the PCB <br> <img width="681" height="592" alt="Screenshot 2026-12-27 020510" src="https://github.com/user-attachments/assets/1b0ee4fb-6aab-4753-83d3-58ee3dd4974a" /> <br> this iis how the board  looks <br> <img width="681" height="592" alt="Screenshot 2026-12-27 020510" src="https://github.com/user-attachments/assets/ba19a367-5729-49b2-9fd8-11c8ba2fc77a" />
+<br> then I started doing more complex routs like connecting the sensors to the MCU , routing the connectors things where I need to use via and chage position of pre exixting routs and component <br><img width="487" height="725" alt="Screenshot 2026-12-27 020643" src="https://github.com/user-attachments/assets/df991d69-6902-4832-a0c5-e4d43aceeeb0" /> <br> this is how the Top looks after rout <br> <img width="1393" height="757" alt="Screenshot 2026-12-27 021535" src="https://github.com/user-attachments/assets/61a4cbc7-ddbf-4dff-b47e-c60f44317092" /> 
+<br>
+then I did the same with the bottom side <br> <img width="1127" height="792" alt="Screenshot 2026-12-27 021950" src="https://github.com/user-attachments/assets/08549e45-0ca9-4684-a2d5-62189406b889" />
+
+
+<br>
+after that I did more of the remaining connection and did the Power connection <br><img width="952" height="791" alt="Screenshot 2026-12-27 022927" src="https://github.com/user-attachments/assets/84c0c65f-ce19-40c4-b8a5-a62a87f7f741" />
+<br>
+then I added the Fillzones and this si how the PCB looks now <br> <img width="845" height="727" alt="Screenshot 2026-12-27 023122" src="https://github.com/user-attachments/assets/b3f0a2ef-d97a-450b-87bb-07604292d5a4" />
 <br>
