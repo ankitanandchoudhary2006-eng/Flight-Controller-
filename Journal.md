@@ -28,3 +28,15 @@ I rechecked everything and things were good to GO . Now I will make the STM32 ci
 So First I added the connnectors for the 4 Motors that could be connected to the drone and the a set of connectors for the RX/TX communicationa and the Serieal wire debugger <br> <img width="442" height="395" alt="Screenshot 2026-12-27 001348" src="https://github.com/user-attachments/assets/dbd3a586-39b0-49e1-a587-d336a65c1aec" />
 <br>  then it was time for the main thing . First I added the decouping caps for it then I added the ossilator circuit for the STM32 then one by one I layed out all the labels and the rest of the connections onto the STM32 and rechecked evething and at the end this is how it looks <br> <img width="682" height="557" alt="Screenshot 2026-12-27 001356" src="https://github.com/user-attachments/assets/32529fdd-09db-453e-a372-f05d805941c5" />
 <br>
+
+## 21 December :- 2.1 hour
+### making the PCB Layout 1 ( Organizing all the components into circuits)
+
+So this is how the PCB layout looked when we started <br> <img width="571" height="586" alt="Screenshot 2026-12-27 003808" src="https://github.com/user-attachments/assets/e87ef092-369a-45f8-88af-c6fc05273c1c" />
+<br> then first I organized the USB-C and the voltage regualtor circuit with it's compoents  <br><img width="866" height="607" alt="Screenshot 2026-12-27 004804" src="https://github.com/user-attachments/assets/19a1da1e-9e07-43b5-a4bd-9f059dcc67f8" /> <br>
+ then after that I made the layout for IMU , Barometer and the magnetomete 
+<br> <img width="751" height="688" alt="Screenshot 2026-12-27 005251" src="https://github.com/user-attachments/assets/745e48e6-203c-49a0-8064-5f4f083f6b86" />
+<br>
+then prior to that and the longest . It took me to make the layout for all the compoentns connected to the STM32 First I placed it's Ossilator circuit , boot and reset button . I made sure that there was enough space for routing later on <br><img width="757" height="522" alt="Screenshot 2026-12-27 010410" src="https://github.com/user-attachments/assets/7afd44dc-7eb0-4995-80d1-c1c5145119fd" />
+<br> then came the hardest part placing all the other capsacitors and resistors near each of the repective connections of the STM32 . STM32 itself has a very small footprint and placing all the caps and resisitor for different connection turned out to be even more difficult because there isn't much of space that I had over to that I should place all of them in such a way that routing aroung them could be possible . Ya after multiple changes . I came up with this <br> <img width="787" height="667" alt="Screenshot 2026-12-27 012141" src="https://github.com/user-attachments/assets/608777e8-2fc3-4e89-9cda-c18b2e2bbeb4" />
+<br>
