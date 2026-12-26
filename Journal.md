@@ -21,3 +21,10 @@ then It was time for the Sensore . Starting with the IMU , First I added LSM6DS3
 <br>
 
 I rechecked everything and things were good to GO . Now I will make the STM32 circuit and the pin connector circuit.
+
+## 20 December :- 2.5 hours
+### Making the schematics - 2 (Adding the STM32 and it's circuit and adding all the connectors)
+
+So First I added the connnectors for the 4 Motors that could be connected to the drone and the a set of connectors for the RX/TX communicationa and the Serieal wire debugger <br> <img width="442" height="395" alt="Screenshot 2026-12-27 001348" src="https://github.com/user-attachments/assets/dbd3a586-39b0-49e1-a587-d336a65c1aec" />
+<br>  then it was time for the main thing . First I added the decouping caps for it then I added the ossilator circuit for the STM32 then one by one I layed out all the labels and the rest of the connections onto the STM32 and rechecked evething and at the end this is how it looks <br> <img width="682" height="557" alt="Screenshot 2026-12-27 001356" src="https://github.com/user-attachments/assets/32529fdd-09db-453e-a372-f05d805941c5" />
+<br>
