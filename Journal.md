@@ -1,4 +1,4 @@
-## 19th Decemnber  :- 4.2 hours
+## 19th December  :- 4.2 hours
 ### Reserching about Flight Controller and required components
 So I did a bit of reserch about Flight Controllers and got to know the there are 4 main components for it . First and far most the MCU . For MCU STM32 is generally considered the best option for DIY flight controller and these chips are also used in commercial Flight controller as well  but there were many variations of these controllers available , So I had to do a bit and then I finalized STM32F411RETx for it as it has inbuilt Flash and SRAM and it had decent core and clock speed required for a Flight controller. <br> <img width="640" height="640" alt="shopping" src="https://github.com/user-attachments/assets/79c05bc4-cabb-4597-8bcd-de407ea24cbd" />
 <br>
