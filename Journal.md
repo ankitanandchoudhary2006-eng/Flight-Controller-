@@ -79,3 +79,10 @@ So the top layer fill zone was a bit discontinous <br> <img width="936" height="
 <br><img width="692" height="602" alt="Screenshot 2026-12-27 030329" src="https://github.com/user-attachments/assets/d6b70a12-a85c-4bb3-9f4b-8a7ae18ad913" />
 <br>
 
+## 27th December :- 1.0 hour
+### Uploaded it on github and made the BOM
+So I uploaded everthing on githib and made the BOM and a proper Readme .
+<br> <img width="1516" height="897" alt="image" src="https://github.com/user-attachments/assets/1192e80f-434c-48e4-8ea1-ee504492325b" />
+<br>
+
+## Total hours :- 22.0 hours
