@@ -14,4 +14,16 @@ So I made a custom flight controller based on STM32F411RETx . It has 4 outputs f
 - Can controle 4 motors
 - Trasmitter connector avilable
 
+## BOM
 
+ | Name | quantity| price $| link |
+ |---|---:|---:|---|
+ |PCB | 1set(5 PCB)| 4 | jlcpcb.com |
+ |PCBA |2 PCB  | 	136.64 | jlcpcb.com |
+ |JLC shipping |- | 9.5 | jlcpcb.com |
+ | Total | |$ 150.14 | jlcpcb.com |
+
+ ## NOTE 
+ **Proper BOM for PCBA is in the BOM.csv**
+
+ 
